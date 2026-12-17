@@ -270,6 +270,20 @@ Books: [Python Programming Beginner's Cookbook](https://www.amazon.com/Python-Pr
 
 Public slides. See also [Speaking](#speaking).
 
+### [Developing Customer Acquisition and GTM Strategy: Get Your First 10 Customers](https://speakerdeck.com/leejaew/get-your-first-10-customers-gtm-masterclass)
+
+Young Founders Summit (now [Wavesparks](https://wavesparks.co/)), Winter 2026 batch. December 11, 2026.
+
+A masterclass on running agentic go to market workflows with [OpenAI](https://openai.com/) [ChatGPT](https://chatgpt.com/) to find and reach your first 10 customers. Wavesparks is a startup accelerator and launchpad for young founders aged 15 to 20 across Asia who are turning early ideas into real ventures.
+
+<p>
+  <a href="https://speakerdeck.com/leejaew/get-your-first-10-customers-gtm-masterclass"><img src="images/presentations/get-your-first-10-customers-gtm-masterclass.jpg" alt="Cover slide of Developing Customer Acquisition and GTM Strategy: Get Your First 10 Customers by Jae W. Lee" width="480"></a>
+</p>
+
+<p>
+  <a href="https://speakerdeck.com/leejaew/get-your-first-10-customers-gtm-masterclass"><img alt="Speaker Deck" src="https://img.shields.io/badge/Speaker_Deck-009287?style=flat&logo=speakerdeck&logoColor=white"></a>
+</p>
+
 ### [Your first AI agent](https://speakerdeck.com/leejaew/your-first-ai-agent-by-jae-lee)
 
 StartSomething student entrepreneurship program, Singapore University of Technology and Design. November 17, 2026.
