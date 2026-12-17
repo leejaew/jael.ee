@@ -17,9 +17,6 @@
 ```
 
 <div align="center">
-  <p class="hero-shot">
-    <img class="shot" src="jae-hero.jpg" alt="Jae Lee in a working session" width="300">
-  </p>
   <p>
     <a href="https://jael.ee/"><img alt="Website" src="https://img.shields.io/badge/Website-jael.ee-0969da?style=flat"></a>
     <a href="https://blog.jael.ee/"><img alt="Blog" src="https://img.shields.io/badge/Blog-blog.jael.ee-111111?style=flat"></a>
@@ -236,10 +233,12 @@ Public slides are in [Presentations](#presentations).
 <p class="photo-row" align="center">
   <img class="shot" src="jae-cybersecurity-panel-2021.jpg" alt="Jae Lee on a cybersecurity leaders panel on Zero Trust Architecture at the Conrad Centennial Singapore in 2021" height="210">
   <img class="shot" src="jae-cloud-datacenter.jpg" alt="Jae Lee speaking on stage at the Singapore Cloud and Datacenter Convention" height="210">
+  <img class="shot" src="jae-hero.jpg" alt="Jae Lee mentoring founders during Techstars Startup Weekend in 2019" height="210">
 </p>
 <p align="center">
   Panelist, cybersecurity leaders panel on Zero Trust Architecture, 2021, <a href="https://www.hilton.com/en/hotels/sincici-conrad-singapore-marina-bay/">Conrad Centennial Singapore</a><br>
-  Moderator, <a href="https://w.media/singapore-cloud-datacenter-convention-2021/">Singapore Cloud and Datacenter Convention 2021</a>
+  Moderator, <a href="https://w.media/singapore-cloud-datacenter-convention-2021/">Singapore Cloud and Datacenter Convention 2021</a><br>
+  Mentor, <a href="https://www.techstars.com/communities/startup-weekend">Techstars Startup Weekend</a>, 2019
 </p>
 
 | Year | Role | Event |
