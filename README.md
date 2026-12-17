@@ -28,6 +28,7 @@
     <a href="https://x.com/leejaew"><img alt="X" src="https://img.shields.io/badge/X-000000?style=flat&logo=x&logoColor=white"></a>
     <a href="https://www.youtube.com/c/askjaelee"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white"></a>
     <a href="https://www.amazon.com/author/leejaew"><img alt="Amazon author" src="https://img.shields.io/badge/Amazon-FF9900?style=flat&logo=amazon&logoColor=white"></a>
+    <a href="https://scholar.google.com/citations?user=iyafmpcAAAAJ&hl=en"><img alt="Google Scholar" src="https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white"></a>
     <a href="mailto:hello@jael.ee"><img alt="Email hello@jael.ee" src="https://img.shields.io/badge/Email-hello%40jael.ee-D14836?style=flat&logo=gmail&logoColor=white"></a>
   </p>
   <p class="site-nav">
